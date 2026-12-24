@@ -26,7 +26,7 @@ The two work on their own, and they work better together: tags, notes and highli
 ## Links
 
 - Downloads: [Releases](https://github.com/furk8n/LabLaby/releases/latest)
-- Changelog (Turkish): [CHANGELOG.md](../CHANGELOG.md)
+- Changelog (Turkish): in the notes of each [release](https://github.com/furk8n/LabLaby/releases)
 - Feedback and bug reports: use **✉ Feedback** in the app or the extension, or open an [issue](https://github.com/furk8n/LabLaby/issues)
 
-> The app interface is in Turkish. This wiki gives the Turkish labels in parentheses where it helps, for example **Read** (*Okudum*).
+> The app is available in Turkish, English and German (**Settings → Language**, *Ayarlar → Dil*). This wiki uses the English labels and gives the Turkish ones in parentheses where it helps, for example **Read** (*Okudum*).
