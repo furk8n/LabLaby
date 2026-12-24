@@ -6,7 +6,7 @@
 |---|---|---|
 | Read / To read | *Okuduklarım* / *Okuyacaklarım* folder | Both ways |
 | Short note (40 characters) | Note | Both ways |
-| Colored tags (Thesis, Exam…) | Colored chips, "My tags" filter | Extension → desktop (edit them in the extension) |
+| Colored tags (Thesis, Exam…) | Colored chips, "My tags" filter | Both ways (create, rename, recolor or delete them on either side) |
 | Quote notebook | Highlights in the PDF | Both ways |
 | Deleting an entry | The tag and note are removed | Both ways |
 | "PDF · 6 highlights" badge on Scholar | Whether the PDF is on your computer, and how many highlights it has | Desktop → extension |

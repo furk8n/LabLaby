@@ -12,7 +12,7 @@ The app keeps running in the system tray (next to the clock) when you close its 
 
 ### Updates
 
-- **Installer version:** updates download automatically. When one is ready, an orange notice appears in the bottom-right corner of every screen: click **Restart and install** (*Yeniden başlat ve kur*). You can also check manually: **Settings → About → Check for updates** (*Güncellemeleri denetle*).
+- **Installer version:** updates download automatically. When one is ready, an orange notice appears in the bottom-right corner of every screen: click **Restart and install** (*Yeniden başlat ve kur*). You can also check manually: **Settings → Updates → Check for updates** (*Ayarlar → Güncellemeler → Güncellemeleri denetle*).
 - **Portable version:** you are notified of new versions; download the new zip from Releases.
 - Skipping updates is not recommended. The extension and the desktop app talk to each other, and an old version may stop working properly with a newer one.
 
