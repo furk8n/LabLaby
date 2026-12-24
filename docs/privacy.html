@@ -8,7 +8,7 @@ footer{margin-top:48px;font-size:.9em;color:#666;border-top:1px solid #eee;paddi
 <header><img src="icon.png" alt=""><a href="./">LabLaby</a></header>
 <nav><a href="./">Ana sayfa / Home</a><a href="privacy.html">Gizlilik / Privacy</a><a href="terms.html">Kullanım şartları / Terms</a></nav>
 <main><h1>LabLaby Gizlilik Politikası</h1>
-<p><em>Son güncelleme: 22 Aralık 2026 (Google ile senkron eklendi)</em></p>
+<p><em>Son güncelleme: 24 Aralık 2026 (Crossref, yapay zekâ ve güncelleme denetimi açıklandı)</em></p>
 <p>LabLaby (Chrome eklentisi ve Windows masaüstü programı), Furkan Safa Belen tarafından geliştirilen ücretsiz bir akademik okuma aracıdır. Bu politika, eklentinin hangi bilgileri nerede tuttuğunu açıklar.</p>
 <h2>Hangi bilgiler tutulur?</h2>
 <p>Yalnızca senin eklediğin bilgiler:</p>
@@ -35,7 +35,15 @@ footer{margin-top:48px;font-size:.9em;color:#666;border-top:1px solid #eee;paddi
 <h2>Ne gönderilir, kime?</h2>
 <ul>
 <li><strong>Geliştiriciye hiçbir veri gönderilmez.</strong> Eklentide analiz, izleme ya da reklam yoktur; veriler satılmaz ve paylaşılmaz.</li>
-<li>Yalnızca sen kaynakça (APA 7 / BibTeX) istediğinde, makalenin başlığı ya da DOI'si künye bilgisini almak için <strong>Crossref</strong>'e (api.crossref.org) gönderilir. Başka bir bilgi gönderilmez.</li>
+<li>Künye bilgisini almak için <strong>Crossref</strong>'e (api.crossref.org) yalnızca makalenin DOI'si ya da başlığı ve bir yazarın soyadı gönderilir; PDF'in içeriği gönderilmez:
+<ul>
+<li><strong>Eklenti</strong>, sen kaynakça (APA 7 / BibTeX) ya da künye istediğinde sorgular. Kaydettiğin alıntının künyesi eksikse ve DOI'si biliniyorsa bunu kendiliğinden de yapar.</li>
+<li><strong>Masaüstü programı</strong>, kütüphanene eklenen PDF'lerde bulduğu DOI'leri kendiliğinden sorgular; künyeyi doğrulamak ve dosyayı adlandırmak için gereklidir. İnternet yoksa sonra yeniden dener.</li>
+</ul>
+</li>
+<li><strong>Yapay zekâ (masaüstü programı, isteğe bağlı):</strong> Kendi API anahtarını ya da yapay zekâ sunucunu bağlarsan, özet istediğinde ya da makaleye soru sorduğunda makalenin künyesi ve metni, soruların ve o sohbetteki son mesajlar <strong>yalnızca seçtiğin hizmete</strong> (Anthropic, OpenAI, Google Gemini ya da adresini girdiğin sunucu) gönderilir. Sen bir düğmeye basmadan ya da soru göndermeden makale metni gitmez ve ilk kullanımda onayın istenir. Bilgisayarındaki yerel bir modeli (ör. Ollama) seçersen metin bilgisayarından çıkmaz. Gönderilen veriler için o hizmetin kendi gizlilik koşulları geçerlidir.</li>
+<li><strong>Claude uygulaması (masaüstü programı, isteğe bağlı):</strong> LabLaby'yi Claude uygulamasına bağlarsan Claude, isteklerini yerine getirirken kütüphanende arama yapabilir; makale metinlerini, vurgularını ve notlarını okuyabilir. Claude'un okuduğu bilgiler Anthropic'e gider ve Anthropic'in gizlilik koşulları geçerlidir.</li>
+<li><strong>Güncellemeler:</strong> Masaüstü programı yeni sürüm olup olmadığını düzenli olarak GitHub'dan denetler. Bu sırada kütüphanenle ilgili bir bilgi gönderilmez.</li>
 <li>Geri bildirim düğmesine basarsan e-posta programında bir taslak açılır; göndermek senin kararındır.</li>
 </ul>
 <h2>İzinler neden gerekiyor?</h2>
@@ -51,7 +59,11 @@ footer{margin-top:48px;font-size:.9em;color:#666;border-top:1px solid #eee;paddi
 <li><strong>What is stored:</strong> only what you add: titles, author lines, URLs and DOIs of papers you tag; read / to-read status, tags and short notes; saved quotes and comments; followed authors, reminders and settings.</li>
 <li><strong>Google sync (desktop app, optional):</strong> if you sign in with Google, LabLaby uses only two narrow Drive permissions (<code>drive.appdata</code> and <code>drive.file</code>). It cannot see your other Drive files. A copy of your library is stored in a hidden app folder in your own Drive, and your PDFs go to a visible "LabLaby" folder if you choose. This data stays in your Google account and is never sent to the developer.</li>
 <li><strong>Where:</strong> in Chrome's own storage on your computer. Your tags, notes and reading list are synced to your other computers through your Google account if Chrome sync is on; the developer has no access to this data. Quotes stay on the computer they were saved on. If the LabLaby desktop app is installed, the extension talks to it only inside your computer (127.0.0.1).</li>
-<li><strong>What is sent:</strong> nothing is sent to the developer: there are no analytics, tracking or ads, and data is never sold or shared. When you ask for a reference (APA 7 / BibTeX), only the paper's title or DOI is sent to Crossref (api.crossref.org) to fetch its metadata.</li>
+<li><strong>What is sent:</strong> nothing is sent to the developer: there are no analytics, tracking or ads, and data is never sold or shared.</li>
+<li><strong>Crossref:</strong> to fetch reference details, only a paper's DOI, or its title and one author's surname, is sent to Crossref (api.crossref.org). The PDF's content is never sent there. The extension does this when you ask for a reference (APA 7 / BibTeX) or its details, and automatically when a quote you save has a DOI but incomplete details. The desktop app automatically looks up DOIs it finds in PDFs added to your library, to verify the reference and name the file; if you are offline, it tries again later.</li>
+<li><strong>AI (desktop app, optional):</strong> if you connect your own API key or AI server, then when you request a summary or ask about a paper, its reference details and text, your questions and the recent messages in that conversation are sent <strong>only to the service you chose</strong> (Anthropic, OpenAI, Google Gemini or the server whose address you entered). No paper text is sent until you click a button or send a question, and you are asked to confirm the first time. If you choose a local model on your own computer (such as Ollama), the text does not leave your computer. That service's own privacy terms apply to what is sent.</li>
+<li><strong>Claude app (desktop app, optional):</strong> if you connect LabLaby to the Claude app, Claude can search your library and read paper texts, highlights and notes while carrying out your requests. What Claude reads is sent to Anthropic, and Anthropic's privacy terms apply.</li>
+<li><strong>Updates:</strong> the desktop app regularly checks GitHub for new versions. No information about your library is sent.</li>
 <li><strong>Deleting your data:</strong> remove items from your reading list, or uninstall the extension to delete all of its data.</li>
 <li><strong>Contact:</strong> <a href="https://github.com/furk8n/LabLaby/issues">https://github.com/furk8n/LabLaby/issues</a></li>
 </ul></main><footer>LabLaby · Furkan Safa Belen · <a href="https://github.com/furk8n/LabLaby">GitHub</a></footer></body></html>
